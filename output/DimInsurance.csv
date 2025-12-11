@@ -1,0 +1,597 @@
+insurance_id,patient_id,insurance_payer_name,insurance_policy_number,insurance_group_number,insurance_plan_type
+0991bd8f,004225ee,Taylor-Allen,accb93ee-151,69b120d7,Medicaid
+76beae33,00f1e1d8,"Washington, Johnson and Guzman",634dff8f-6d0,a546c2e8,HMO
+aecad294,0166957f,Page and Sons,ecb2fb80-9c4,6290dceb,Medicaid
+a28daab0,0187df11,Page and Sons,ee2a5d2a-694,42b59b5d,PPO
+7f843dc8,01eb7c1a,Taylor-Allen,f1127180-a69,3585abd5,HMO
+24777158,02228a24,Taylor-Allen,4dc27da3-808,5affa209,Medicare
+be46f9df,02cc08fb,Nichols and Sons,0b9b79ab-1fd,065e1a5b,PPO
+42fecea6,03acb6df,Nichols and Sons,916a6a69-929,8888d363,Medicaid
+0c13f54e,03bed7dc,Taylor-Allen,c4084a5f-d5f,99d4a5d7,Medicare
+2853a99b,04308cc9,Nichols and Sons,314fa79c-53a,c2590634,HMO
+cb76eb55,045540dd,Nichols and Sons,6530770c-9fc,fac3d512,PPO
+dc4c2195,04c5c408,Anderson LLC,8972cad2-eaa,40ccbbdb,Medicare
+a5fc8d02,04cef803,"Washington, Johnson and Guzman",de3566e5-64f,d565f189,PPO
+3b61f1aa,04f7bbe3,"Washington, Johnson and Guzman",b16462bd-c1b,ca9a6005,Medicare
+7b7f699d,056eeb33,Taylor-Allen,fb067570-53a,3de4570e,PPO
+5bc363cd,05b2e24d,Taylor-Allen,6f55cf98-639,ebcee184,PPO
+409c2948,05d83397,Page and Sons,0d9b43aa-169,ed2ba967,HMO
+65fc8ee5,065e52d0,"Washington, Johnson and Guzman",259b6f64-f6c,adbeb6da,PPO
+265db41c,06d04a28,Taylor-Allen,2681f6e7-116,646f685e,Medicare
+24e76ee2,077054dd,"Washington, Johnson and Guzman",d65b2a0b-866,531f607a,Medicaid
+0927f097,080235e4,Taylor-Allen,ff0017f5-1f0,0a0779d0,PPO
+60d7f233,08347b54,Page and Sons,351674af-cbb,49e71d11,PPO
+c13dcd46,088998e4,"Washington, Johnson and Guzman",7fa7d0ad-e16,1d0b4738,PPO
+0dda2c5f,08f2323b,"Washington, Johnson and Guzman",0dfe3967-170,84cf4e79,Medicare
+00af1ee2,095945fc,Taylor-Allen,685c3038-726,84bcd5df,PPO
+6a378efc,09b02564,Nichols and Sons,043d8921-800,d3a8cf5a,Medicare
+5d07fc0f,0a08d016,Anderson LLC,7134b444-4c1,a42e0edc,Medicare
+83224c92,0bbd24fd,Taylor-Allen,eed57d7f-790,437a9754,Medicare
+230918b9,0bf8d436,"Washington, Johnson and Guzman",4ef9f548-42a,96bf06f1,PPO
+8dc5a67c,0c4f3882,Anderson LLC,87149a53-025,10ecb465,Medicaid
+523ac6a3,0d0d720f,Nichols and Sons,711b3ac1-4fc,70d81296,Medicare
+66544681,0d5f4307,"Washington, Johnson and Guzman",77bff5b1-825,f53ddba9,HMO
+79949663,0d8ec225,"Washington, Johnson and Guzman",5acc7f5f-ecb,a644c29a,Medicaid
+5f7734bd,0f22cd1f,Page and Sons,2da9e587-382,a5af7d7b,Medicare
+3a0c0cab,0f4d1110,"Washington, Johnson and Guzman",5af30bf9-dd9,f52f2da6,Medicaid
+27822fb9,0f702892,Anderson LLC,e7665e5d-e40,791692c2,Medicare
+1038dc58,0f9005e5,Anderson LLC,5ce2b7cb-083,6987742f,Medicare
+66073a0a,0f976463,Anderson LLC,24d1acca-d6c,331d369a,Medicaid
+b6283154,103da621,Nichols and Sons,059b2133-de8,6b69ab35,Medicare
+1184f1d5,105ce6be,Taylor-Allen,6d363b6c-0fa,107c7a41,PPO
+cbb4ce7c,11c80af0,Taylor-Allen,aa4c49fb-98f,cad7be63,PPO
+5fbfd44a,11ce6d17,Page and Sons,211b4a8c-e97,e47260cf,Medicare
+79a0fdcd,12272faa,Taylor-Allen,a9ee8858-4d4,e7552270,PPO
+9fb86330,12395c6a,Nichols and Sons,f51aa875-284,cd395ca9,Medicaid
+ecd2d8ce,12a2a043,Taylor-Allen,e11f209d-336,4fea0e03,Medicare
+a25cd45a,13bfa02a,Anderson LLC,71698b29-da2,d56567f3,Medicare
+949edf3a,163288bf,"Washington, Johnson and Guzman",18f716ed-2c8,d039c1fd,Medicare
+1a62c237,16bcaea5,Page and Sons,bf5c166f-162,1e30b9e1,Medicare
+71b8db54,182c1487,"Washington, Johnson and Guzman",570fb48f-349,9b654947,HMO
+d11392dd,185bec67,Page and Sons,00e5e186-902,0d5d2ae8,Medicaid
+37338456,1862973c,Taylor-Allen,1d08822e-4a2,01207453,HMO
+974d9896,1864c784,"Washington, Johnson and Guzman",aeab7969-93c,639c8fe9,Medicare
+fca7eb77,18b12c0b,Taylor-Allen,5c544132-3e2,4deae7fd,Medicaid
+54e97ada,18b80d95,"Washington, Johnson and Guzman",de27efb4-e9d,65230e42,HMO
+7a8e6b28,18f661eb,Nichols and Sons,c4920a7b-e0f,d1dd4413,HMO
+7c031f5b,193f0513,Anderson LLC,b1381431-391,7bd69f74,Medicare
+4430aa29,196a8d1a,Nichols and Sons,b32f176f-2b5,e18e1cb7,HMO
+339411b1,1a73e6cd,Nichols and Sons,47eb62fb-2cf,ed2cc357,Medicaid
+0eb30539,1a88a3f7,Page and Sons,ea1ccf46-3ea,a6775d06,PPO
+30a056d9,1a896a9a,Taylor-Allen,201b93a9-0b1,c1fe2beb,Medicaid
+f4557853,1b3a7f74,"Washington, Johnson and Guzman",a6e0f7ec-350,8d5e50a8,Medicare
+4b4e57be,1b3f9c53,"Washington, Johnson and Guzman",aae3c228-7fd,211065a3,PPO
+b39a3c60,1b5e0f90,"Washington, Johnson and Guzman",54bfd7cb-c1e,63b096a7,PPO
+2eb5eef3,1bcb1538,Anderson LLC,c27046cd-c0d,190b9316,PPO
+4ed6a05e,1cbcd6ed,Page and Sons,ff5478e0-05d,b3695dd1,Medicare
+8efe3fad,1d1cf8fd,Anderson LLC,af9a98e4-470,32245f6b,Medicare
+f02adf3f,1d40b82b,Taylor-Allen,6f6eeb5a-a28,ceb4efd4,Medicaid
+3693b56e,1d878af5,"Washington, Johnson and Guzman",1165aeb9-796,a74a2a5c,PPO
+c97afc8d,1db47e5b,Page and Sons,43dc3d0a-1e6,83c179d5,Medicaid
+9eeeef6f,1dd16331,Taylor-Allen,d52a49c9-55e,6beb7eb1,HMO
+e2c3eac8,1e5c4aab,Anderson LLC,0db90634-c33,1c496022,PPO
+70ff887d,1e5ca4b0,Anderson LLC,caa7700f-9cb,e070e354,HMO
+fb122e51,1ea09a8e,Taylor-Allen,d19f45a0-dd4,d9c98271,Medicare
+c94d1379,1ed3155b,"Washington, Johnson and Guzman",0e31af26-e11,74342551,HMO
+86a11e3f,1ee492be,Taylor-Allen,01bc7ef1-9e1,79d01e00,Medicaid
+abcd3f2b,1f0260ce,"Washington, Johnson and Guzman",1fc8f7c4-2b6,32f0f04e,HMO
+4e9f3822,1f12c35c,Page and Sons,492b38a2-972,8109deca,Medicare
+3085b222,1f663ed8,Nichols and Sons,4683d02e-36c,724a4866,Medicaid
+3acedcb8,1f7dc324,Page and Sons,902e8e90-663,6e4da531,HMO
+ca41f820,1fce698d,Page and Sons,1cfdca57-817,e701f5bb,PPO
+997ddab1,1ff5163e,Taylor-Allen,37e8996c-5fe,6f04a187,HMO
+bd8837c1,213747fb,Page and Sons,3ba7cac9-964,8fda7dc5,Medicaid
+7bcaee84,214ad95e,"Washington, Johnson and Guzman",f7c31989-ca8,816aff4b,Medicare
+9b68399b,21596b89,Taylor-Allen,33764e2e-f07,f9b906ae,HMO
+4337af64,217686ba,Nichols and Sons,d60753cb-355,6f8072fd,Medicaid
+1fc01d88,22eed36b,Anderson LLC,56ab04b5-04f,cf346e7a,Medicaid
+ae2f8795,23056426,Taylor-Allen,328634a5-859,3ecf5b3c,HMO
+c2683c4e,23559a37,Page and Sons,ba55e57e-50a,c5b5b2dd,Medicaid
+f2ab0274,23733b46,Page and Sons,04b78431-043,8e602ede,PPO
+ff672716,250eaaf1,Taylor-Allen,22bee0da-f86,2b6e591a,PPO
+2f65740c,2586afb6,"Washington, Johnson and Guzman",caa8e724-41c,6f7efd93,PPO
+c058ea8a,258b9349,Nichols and Sons,27786fc3-c1a,d9460949,HMO
+5ce05ccc,25fd2f7c,"Washington, Johnson and Guzman",6ec853a7-1ce,f9fa88de,PPO
+9807f296,260ceedd,Page and Sons,83a489f6-eba,6f07d36c,Medicaid
+84766dc3,2611bb9e,"Washington, Johnson and Guzman",0f2dbca3-4ed,7f8392cc,Medicare
+76fa768b,264675e9,Nichols and Sons,87ff454b-20e,7b9e43eb,HMO
+9f53ebfe,26d9afd7,Nichols and Sons,65b8e55b-96b,ef242855,Medicare
+2faec139,2715ccfc,"Washington, Johnson and Guzman",b8cf2bd6-c99,91bdbac9,HMO
+88108e00,278b4cc0,Page and Sons,100c2601-816,6964c210,HMO
+9dcc2aee,29650da8,Taylor-Allen,018c8438-563,4007330b,HMO
+334cead0,29f01d5c,Nichols and Sons,94d1ef97-9cd,d820eacd,Medicare
+8ea1a293,2a008b00,"Washington, Johnson and Guzman",7376cde7-363,f6c68881,Medicare
+8f7a734e,2a013b99,Taylor-Allen,64f9d416-86d,0261c4ea,Medicaid
+1ffbbdc4,2a1fcf95,Taylor-Allen,d17495e6-e57,6a47c693,HMO
+f0229dd9,2ade4fa2,Page and Sons,d8c476f4-fc4,fe6d8631,Medicare
+157007df,2b50bb4f,Nichols and Sons,ece23657-4cc,858ab2dc,PPO
+631031f4,2bd07ec6,Taylor-Allen,86728bc6-1c5,756a5362,PPO
+e19f6c74,2c403251,"Washington, Johnson and Guzman",1f69c383-aca,e09a4847,Medicaid
+e3efaddf,2cf1487f,Page and Sons,301aecd9-73a,99744468,PPO
+f0698107,2d912df3,Nichols and Sons,86996a02-ff9,ce9e764d,HMO
+beedb58f,2df9ab12,"Washington, Johnson and Guzman",7e006ef5-666,fef146f3,HMO
+dc085aaa,2e24b280,Taylor-Allen,e30bdfb9-64a,27455c77,HMO
+74a3832e,2f22c569,Page and Sons,232e8382-0c5,a85b4d4f,Medicare
+2ea68ec8,2f754707,"Washington, Johnson and Guzman",21c8b35d-658,e06ec019,Medicaid
+d5f13f6a,302c719e,"Washington, Johnson and Guzman",91811aa5-bbc,c89d1513,Medicare
+c58a35b9,30515ef6,Taylor-Allen,1be5a247-0a9,e654f423,PPO
+3e7a7cbb,30b920bb,"Washington, Johnson and Guzman",a4d4b5f3-c56,7ea47363,PPO
+46bb7b28,30fc4059,Nichols and Sons,a659e864-c1d,98c33d02,HMO
+4d8c89a1,3129f66f,Taylor-Allen,63b7474a-84e,3343010f,HMO
+7c53cdd6,3167f439,Nichols and Sons,e5574b05-f49,23fa7e48,Medicare
+5e0fa7bd,317ee551,"Washington, Johnson and Guzman",56453e39-88d,b8207a34,HMO
+40e33081,31b76c20,Page and Sons,5493d1fb-44c,e6efd749,Medicaid
+4c83c213,32590418,Page and Sons,14668f61-65c,53b8cd0e,HMO
+076b2c06,3353ae0c,Taylor-Allen,5d44c114-a95,d23473be,Medicare
+2f2708e4,337e94a0,Taylor-Allen,68e4f799-575,ee83b4ec,Medicare
+913b7864,33b56c78,Nichols and Sons,6c501d0d-919,ffbd1484,HMO
+15607df9,33fb4b4f,"Washington, Johnson and Guzman",cca380aa-610,6efe9b64,HMO
+1c098718,34778f8f,Nichols and Sons,344eb272-968,b0d35fa8,HMO
+b22ace2d,34959ee7,Page and Sons,df8b6d6b-d59,822af5bf,PPO
+d7dbc1cd,356c0d29,Page and Sons,f59762d5-58d,023a88d1,Medicare
+130fed70,359c5942,Page and Sons,16aaa8b9-b14,8d66435c,Medicare
+51d5720a,35a6990a,Anderson LLC,e839930a-57f,1e5b6dc9,Medicare
+4175cde2,360123a6,Page and Sons,f433f9bd-f6a,a4e16b04,PPO
+fc5054b5,367ef65e,Page and Sons,c9654efd-53d,c66189a0,PPO
+1f4a907b,376ab11e,Page and Sons,4cad1c41-c0b,60d968a5,Medicare
+0dea7b6c,387036e7,Taylor-Allen,1739bcff-89b,7cfb06b0,PPO
+e528277c,3878943f,Taylor-Allen,d648475f-ff9,8a28ff2a,PPO
+4028a9cf,3aa220f2,Nichols and Sons,3f372c67-0b6,5b01b03b,Medicare
+f9e126ca,3aec6af5,Anderson LLC,431bf814-244,a6363913,HMO
+473e4d82,3b14a6cb,"Washington, Johnson and Guzman",8b87ea38-4f6,56ad31f8,HMO
+f59baa4a,3b6b1b04,Nichols and Sons,848b45a7-1dc,611e9e7b,HMO
+4ae23e7c,3c02adac,Nichols and Sons,32f79b67-60c,0d67e22d,PPO
+11ce2130,3ca2a567,Taylor-Allen,d9a33073-34d,7c7ff6aa,Medicare
+ea82faca,3cdf04b9,"Washington, Johnson and Guzman",83711aec-fd0,e37d6549,PPO
+16a6433f,3d04a2eb,Taylor-Allen,b7f27795-7e9,0efc30ce,Medicaid
+b86c223a,3d5c5019,Nichols and Sons,1d6a8eed-291,4e8f7f4c,Medicaid
+1032df61,3d6183a6,Nichols and Sons,eba4a7dc-0d4,8c6650c4,HMO
+c32dfa73,3d9ed5a8,Taylor-Allen,0ab36a4a-be8,b53eb8bd,Medicare
+e22cc373,3dd32ebe,"Washington, Johnson and Guzman",6d327209-f92,d75706b0,HMO
+6dafbd7a,3ddcc476,"Washington, Johnson and Guzman",a7a52b40-dc3,3641fbf0,Medicaid
+8d9bd9d1,3df37a37,Anderson LLC,8623c7d2-613,f82e83cd,Medicare
+db501066,3e7dfb9f,Page and Sons,24894132-540,8964a7a9,Medicare
+84a9a5c6,3e889148,Anderson LLC,0fe68f53-812,937939ff,HMO
+9a503f2c,3ed7418f,Page and Sons,f1d3f020-e0e,cbfc5632,PPO
+fe5291ad,40ed82b0,Nichols and Sons,c6335e35-4da,910fb17c,Medicare
+44ca6043,4151d1df,Page and Sons,8ebbae37-9b2,f31e3084,Medicaid
+f6869aa0,418b4875,Anderson LLC,76b56f94-9ad,da14fcfe,PPO
+c88ea589,421270a3,"Washington, Johnson and Guzman",4bf5ee7e-944,53cc91b6,PPO
+a4f0c847,42c7029d,Taylor-Allen,7dc73a43-c12,4a2f5fc5,HMO
+cb8d9cbb,42c9b8cc,Nichols and Sons,e1e045b6-317,20b7221f,PPO
+4c27c030,430909c6,Anderson LLC,16e7054b-f5a,73ff80db,Medicare
+356ea253,44418a7b,"Washington, Johnson and Guzman",3ec8c028-a02,9c55f53d,Medicare
+25dbe94c,444d757f,Page and Sons,784f0d8f-a11,f53efaaf,Medicare
+99e0ff00,44ca72b0,Page and Sons,5fd7df36-fdf,21861eb8,PPO
+cb1a9050,454dbb68,Page and Sons,3a92840e-415,1af0389c,Medicare
+51a2dd36,4551971f,Nichols and Sons,b5c2a1bb-d91,18a23733,Medicare
+9473d8b9,47166ae6,Anderson LLC,c9f0be1f-6ee,f2a16e52,PPO
+d42de890,478d745c,"Washington, Johnson and Guzman",93bdbea9-511,395379bf,Medicare
+b413f27e,47a73e6f,Taylor-Allen,865d2131-b46,00fed79e,Medicare
+40c93a99,480f5366,Nichols and Sons,fcb1c7a3-594,c460ce8a,PPO
+ba9ea5d7,481af92e,Anderson LLC,be5600c3-8a4,0bc82c78,HMO
+d8093426,487e9916,Nichols and Sons,84e84586-257,ba58899d,Medicaid
+08e78e97,48807b46,Taylor-Allen,cf24a2d3-754,227bda9f,Medicare
+b9f17f50,48848e4e,Nichols and Sons,a250a06a-721,7b72f593,Medicaid
+1746f0f0,494e954f,Anderson LLC,e3eafa0c-b78,78f2b50a,Medicaid
+32b2409a,49b1ecc3,"Washington, Johnson and Guzman",c5841adb-ee1,f09c1abd,PPO
+2ef031ef,49f9fd6b,Nichols and Sons,1b3e4887-6b9,86bd6d9a,Medicaid
+5d3a98c8,4a5f7540,Nichols and Sons,5a18aad5-0a0,d94a83d8,Medicaid
+6d6b132e,4a630aac,Taylor-Allen,1a84df99-15d,2fa4559e,HMO
+d492410a,4a9e8b94,Page and Sons,9d973c76-1af,3de70973,PPO
+6365499b,4afdde79,"Washington, Johnson and Guzman",01c7b0ab-bd3,b5644459,Medicaid
+5f92b9b9,4b07c50f,"Washington, Johnson and Guzman",da42b0f9-4c6,85a803fa,PPO
+b8e61fb5,4bd6dfbe,Nichols and Sons,902e8772-add,ca20dc54,Medicare
+79f6ebe0,4cc5d49b,Taylor-Allen,2319ffae-ff1,d561b9c2,Medicaid
+977727fc,4ce82f83,Taylor-Allen,1d25d6f3-8c5,21ab17a9,HMO
+a1082fa9,4d13b1f5,Taylor-Allen,0d832f3e-5c4,d695964c,PPO
+a99953e6,4d14548e,"Washington, Johnson and Guzman",4fc0a5dc-c91,e746eabb,Medicare
+850ca18c,4d50a010,Nichols and Sons,4832f02d-325,238bb4d3,Medicare
+1e1ff08a,4ec9429e,"Washington, Johnson and Guzman",5fcb42d2-4c1,334bc706,Medicare
+67756a9e,4f4c183d,Anderson LLC,d3d2a4fc-ff3,8c8d6ebe,PPO
+e586a7ba,4f84bb33,Anderson LLC,b8c4b363-90f,f75c88ef,HMO
+2973c077,4f9e8f3e,Page and Sons,0508d85b-2ea,cba1151f,Medicare
+b09a3a22,4fa0bb2b,Nichols and Sons,6e9dcf79-052,c0f41684,PPO
+e7286abf,4fe140c2,Anderson LLC,8ca50f2a-ebe,7634dea5,Medicaid
+0d970a9d,500e05c8,Taylor-Allen,dbfd2f24-bde,cc05a4fb,Medicaid
+9aa1e76b,5017d9cd,Page and Sons,2c2ab78c-211,8e86aba7,Medicare
+9da5e550,5050fe95,Taylor-Allen,4867c0b4-980,ca4c6554,Medicare
+fe595e02,50d32cf3,Page and Sons,c3104b5a-935,e3bd04ab,Medicare
+fa3e779a,50f95533,Nichols and Sons,97f3cc8a-da1,af411f6e,Medicaid
+360a725b,51489ec6,"Washington, Johnson and Guzman",63b0e9b0-653,de4e69a0,HMO
+84610974,51d29cc3,Taylor-Allen,a025a80a-500,b0a3d410,HMO
+b73fad1c,52040004,"Washington, Johnson and Guzman",29fd67cb-baa,7e7883ef,HMO
+ced0f21e,5303e73e,Nichols and Sons,44b6c0a4-685,3ced7e49,HMO
+2ead00f1,54188e9d,Anderson LLC,fb2b1dcb-e7f,0e9266d6,Medicaid
+38fc3a6b,5450b0ae,"Washington, Johnson and Guzman",968e4e05-839,26a07565,Medicare
+cdbf7134,558a80df,"Washington, Johnson and Guzman",5700f616-b42,055c20d4,HMO
+78e5d0f3,56667c92,Taylor-Allen,74ef0a94-d46,70c1e6a4,Medicaid
+a8677ffc,56667ce6,"Washington, Johnson and Guzman",a1b5b5f5-547,83260f3c,Medicaid
+b1a2b581,56db7bcf,Page and Sons,6cb3f338-4ae,53f1a031,Medicare
+c7cbd4e0,57197bbc,Page and Sons,5dd072a8-863,d5ef3123,PPO
+73c394b7,580cd37d,"Washington, Johnson and Guzman",fe339463-d14,ac34234b,HMO
+501bdf22,5811bce4,Nichols and Sons,281df7bd-ad6,babf9b9c,Medicaid
+d23fb9e0,58368388,Taylor-Allen,27f3a5b5-283,7c151780,Medicare
+62bdd92d,5a4e250e,"Washington, Johnson and Guzman",f46e60cf-371,2e8ceb93,Medicaid
+e803f802,5a5e694e,"Washington, Johnson and Guzman",faf79575-f4f,9ba4ec0e,Medicare
+e1f0198f,5aa825c4,Anderson LLC,48e4e46d-dcf,fc597d4b,Medicare
+e4623eb4,5be128b0,Taylor-Allen,de957fd0-256,b6627b89,Medicare
+093e5003,5bf6e565,Anderson LLC,6d7d8d21-88d,ac049b31,HMO
+a3cda7f2,5c2d8729,Taylor-Allen,41b6fc5a-835,77078825,Medicare
+15b37791,5c599134,Nichols and Sons,bdeabc3d-590,aba1285a,HMO
+2b15c17d,5cef6124,Anderson LLC,8feb9905-fe8,b06ac168,HMO
+9a4e3eaa,5d48626e,"Washington, Johnson and Guzman",093d0cb0-eb7,30c8308b,Medicaid
+59d314d7,5d6b4ae1,Anderson LLC,12c4713f-35a,900a0ebd,Medicare
+09399b69,5e162903,Nichols and Sons,45f83fcf-a20,14cd2f2c,Medicaid
+3011f5ff,5e517f03,"Washington, Johnson and Guzman",a34c4098-f9a,d039f149,Medicaid
+8e7f14f7,5e873efa,Nichols and Sons,8eee2cf6-e2e,219803de,HMO
+e15768ce,5f2ac7d0,Nichols and Sons,a09f3af2-a47,e105e40a,HMO
+ac990090,60b8c97f,Nichols and Sons,ae810123-880,64dbae1d,PPO
+536f2fad,619d19fa,Nichols and Sons,b824bb11-b52,8e9b5b41,Medicare
+26813d4a,621c2d61,Page and Sons,bed97d35-5a1,4e22323c,Medicare
+288c717d,628de971,Nichols and Sons,fee5f3dc-8f6,6da9571d,PPO
+e8584482,62d6e7ad,Nichols and Sons,ecace477-2d8,2ac77702,Medicaid
+cc197840,631e7dde,Nichols and Sons,2fe926d0-554,71a7c7fb,Medicare
+d38eeed7,63965f50,Nichols and Sons,115bc6da-f49,16a3869b,PPO
+7ede52ea,6483be68,Anderson LLC,051a845b-dc2,c5664334,Medicaid
+e4b5c2e0,650e0e51,"Washington, Johnson and Guzman",28ba39a3-e91,9537b337,PPO
+db0a982f,653d6915,Taylor-Allen,dab62570-b8b,46700919,Medicare
+bbd521c1,65cb5074,"Washington, Johnson and Guzman",2d91d35e-deb,725ebe16,HMO
+56761fe4,65eea9f6,"Washington, Johnson and Guzman",a9ebcdb9-9a7,619eec08,HMO
+5763abae,66751d22,Anderson LLC,20fd9d78-c92,c67c03ae,HMO
+b46f8300,67e9f93b,Page and Sons,2b2f3ccb-f95,634ef3e4,HMO
+63b116f3,691c1374,Nichols and Sons,05f534f9-38d,53e41f08,HMO
+61ef4965,69226c81,Anderson LLC,b068a774-f09,6bb1a1f2,HMO
+5f3eca33,69934ebb,Page and Sons,af5d841a-d58,d79099b9,HMO
+ca63287e,69af1bda,Nichols and Sons,1a215705-de0,bea5db0d,Medicare
+45a68a1f,69c57d09,Taylor-Allen,c44f3b8a-1f6,a854dce8,Medicare
+96e80c2e,6a5fc1c8,Anderson LLC,59ec3312-5b4,3f4ce34a,Medicaid
+40713952,6ad0f875,"Washington, Johnson and Guzman",d638334b-72c,093b7d68,PPO
+7f19583c,6ad85e43,Nichols and Sons,b67076ca-8e0,7daa255f,HMO
+77bc2ad5,6b2fb8f5,Anderson LLC,5f25c776-214,07a7b64c,HMO
+c99307a4,6b42787b,Taylor-Allen,f42ffbbc-e43,a293dbde,Medicare
+5b7e5c9c,6c1546ab,Page and Sons,dc4e750b-da7,9fd8e79d,Medicaid
+624c48eb,6ccd36e6,Page and Sons,5f5a4ada-821,3e30681e,HMO
+ace58dfb,6d3d1bf6,Page and Sons,d7b380ce-00b,4b417faa,PPO
+d9098a28,6d63c595,Nichols and Sons,8b7220cc-3fe,9697de35,Medicare
+a701fc0a,6dcb2af1,Nichols and Sons,3009354d-f1a,ae0b55c9,Medicaid
+814d073d,6dcb79df,Taylor-Allen,3bfee2ba-5a5,0bd74af8,Medicare
+2d8c31ca,6e02ac3f,Nichols and Sons,2be97cc2-f9f,927c83bc,Medicare
+e8ec503a,6e3fcf72,Nichols and Sons,6182f361-ea5,21f3d861,HMO
+24c8e99c,6eee9121,Anderson LLC,683da6d5-4cc,ce6f3982,Medicaid
+519ff369,6f709d6e,Page and Sons,71ed7897-b6b,08535216,HMO
+bd6be4a7,6f834e7c,"Washington, Johnson and Guzman",666f2b33-97d,8533d938,Medicare
+bfb75496,6f93a0a8,Page and Sons,6ab9753c-396,f0466ee1,PPO
+1c7807f7,6fcb054d,"Washington, Johnson and Guzman",79b0a815-72c,1abaf95c,HMO
+3856da91,704c400d,Page and Sons,2f0fd9b1-629,4fdf9c28,Medicare
+546d8555,714fe59b,Taylor-Allen,b050e60c-bb9,562c9d72,Medicare
+610dd46a,71fea6f0,Nichols and Sons,ab804d29-481,d91ba00c,Medicaid
+a2473c69,7228a71e,Nichols and Sons,b4eb0f88-21a,b5dcd1cf,Medicaid
+8287f360,72321a99,Taylor-Allen,9cf7f550-612,507d3b99,Medicare
+adb15e41,7234e34b,Taylor-Allen,50c6f598-fa3,5f99d9fa,Medicare
+b0855499,72651209,Page and Sons,909ab7ff-fb2,6a3dbb2c,PPO
+92add075,72ba902d,Nichols and Sons,1798c0e3-dfa,390d4251,Medicaid
+48cf79a8,72f7cd0d,Nichols and Sons,cf1b1c9c-e12,1fdf791e,PPO
+c2e2d28a,7423b5fa,Anderson LLC,75d6dc32-912,29fab79e,PPO
+ef4889b9,74352009,Nichols and Sons,60831fa5-c9e,809f36ea,HMO
+2d3fb39c,745175f1,Taylor-Allen,174996bd-22b,021672a0,Medicare
+3daffaa6,753abb06,Page and Sons,f24ebda0-cd3,1abe03db,PPO
+f4966240,75b01817,Anderson LLC,7cf4452e-b05,3d42941f,PPO
+c357b7bf,7638ac76,Nichols and Sons,1729c542-27b,c6a9a4a2,Medicare
+312738a1,7659a9fa,Taylor-Allen,8f142eef-693,3871a68a,Medicare
+b36cd2ac,76a97518,Page and Sons,f7b8b4c9-432,b61a145f,HMO
+d2cd18ee,76b32213,Nichols and Sons,88e93ec1-158,7bedce74,Medicaid
+6b8b15eb,774a6bcb,Taylor-Allen,ba65e7a2-1dd,956cac60,HMO
+9687c209,77633a1c,Nichols and Sons,98144bfc-3ce,957fc043,Medicaid
+c310e83d,77c8005e,Nichols and Sons,153b815d-cc2,5cd2e27b,PPO
+5154aa66,77d9234b,Anderson LLC,0a08a064-7aa,c8cc6d3f,Medicare
+ede900c4,781e52f3,Taylor-Allen,5d3e6867-556,5c771f95,HMO
+2fa1454e,7883ffa3,"Washington, Johnson and Guzman",f3290089-7c5,5a25b161,PPO
+2e6acbae,789f6ff7,Page and Sons,54062913-f1b,fd3233cd,Medicare
+95ebfb1b,78ab24f1,Nichols and Sons,31e9a106-f01,29199376,PPO
+66c35b94,78ca739e,Page and Sons,0cfb5693-e10,b58395a1,Medicaid
+c0e1dbbc,78fe6cd6,"Washington, Johnson and Guzman",4cf94f96-f36,b708134e,Medicaid
+ed69bc64,7948e9aa,"Washington, Johnson and Guzman",7641c776-b11,2f074981,PPO
+4402ab6b,79a0b944,"Washington, Johnson and Guzman",28bf2492-52b,89cb1867,HMO
+d71d5559,7a11cc3b,Page and Sons,70396624-f20,07a950dc,PPO
+192ddc43,7a49afca,Anderson LLC,d54c7f18-34e,e51678b9,Medicaid
+91cc5066,7a501849,"Washington, Johnson and Guzman",8daa63a9-92f,7978cc7f,HMO
+fd65d40d,7bffdb57,"Washington, Johnson and Guzman",70d68ba1-827,a70094c6,Medicaid
+d2c5997b,7cf81342,Nichols and Sons,61201b26-b8e,fa908b0a,PPO
+5aa5fa90,7d529530,Page and Sons,f8fc04b2-b07,43f088a9,PPO
+dc8c4dc4,7d76b44a,Nichols and Sons,657dbac5-e70,1685da63,Medicare
+82d3978d,7dc074b3,"Washington, Johnson and Guzman",c8364c21-fc1,5fcbae90,HMO
+5603be53,7e9a892d,Nichols and Sons,14691352-a5c,cc6fd8e2,HMO
+6714169e,7ebf9ae8,Taylor-Allen,54d6e6f4-8b7,351c20d6,HMO
+9b30a5d3,7f5d595a,Anderson LLC,bbdb8cdd-e3c,bf0cef4e,Medicaid
+233372ac,7fc8c972,Anderson LLC,73eef276-4e1,2b663ae8,Medicaid
+3794e392,81191420,Anderson LLC,31733a6c-70c,9bdf9320,HMO
+288fc900,81d098f9,Nichols and Sons,48ca344c-a34,96f5a245,HMO
+a6a31ec5,81e72e94,Page and Sons,3d1d821d-d88,5410bbd3,Medicare
+219121a7,81f5429e,Taylor-Allen,1a89d1f0-530,1ac9aa3d,Medicare
+03069bdf,8237936e,Nichols and Sons,d6192bb0-1f0,7f4e8f55,HMO
+5b51a0d3,8255c39a,Page and Sons,16dc6086-ef8,d9b43f8d,HMO
+e6012dfc,82c0f4be,"Washington, Johnson and Guzman",42e50a5e-948,e33f3217,PPO
+3c15ab20,82d523fa,Nichols and Sons,9225ba3b-2b4,b18f91b8,PPO
+70314cb9,83977ffc,"Washington, Johnson and Guzman",9706a832-1c3,060e4458,HMO
+25444498,8440159b,Anderson LLC,0f72756e-acb,cad73829,Medicaid
+0ef3cdf3,844c6999,Anderson LLC,95b71416-f75,61177fab,Medicare
+70273457,84e5bcda,Nichols and Sons,d31d7583-e45,1bd699b1,PPO
+31afd084,853383f2,Anderson LLC,90236bd9-2db,8af17f28,Medicare
+4a47a84e,858c82ae,Taylor-Allen,fba36306-041,9665eb45,PPO
+de38dff1,85c2b02e,Page and Sons,9cc1b142-de8,bcf75b9a,Medicaid
+14f0235e,861988d0,Nichols and Sons,db0dd791-657,5a588d91,HMO
+83623fe5,86377228,Page and Sons,96a16acd-f7c,2e723c31,HMO
+6a540a47,86970ef7,Anderson LLC,bbc18092-710,4a377ea9,Medicare
+9739556b,86db644e,Nichols and Sons,2c9b8bdc-19d,6c5ab560,Medicare
+ef042716,86ea52f7,Taylor-Allen,4208dfa0-7cc,24b7dc3d,Medicaid
+cd1c6a55,871fdc55,"Washington, Johnson and Guzman",d26c3305-41f,685e5400,PPO
+ef92f943,88e32e7d,Nichols and Sons,d609e5b3-d1a,4b552150,HMO
+835f799a,895b9751,Page and Sons,3f2c741f-324,a2df6935,Medicaid
+56c0da45,8aa8a442,Nichols and Sons,3079e4c7-c77,6d142580,HMO
+86ef72ff,8adc8261,Taylor-Allen,06e0dfd9-d15,e5f56889,Medicaid
+6b5ccc0d,8b1dff4b,"Washington, Johnson and Guzman",0604560c-11d,4f7e2976,Medicaid
+032cf5d1,8bd0a5a4,Page and Sons,4a293c21-f27,59247788,Medicare
+19c02e03,8be2b74c,Anderson LLC,989d19cc-916,0a70dd38,Medicare
+388ca42f,8caddec4,Taylor-Allen,06c4727a-a54,82b9de1f,Medicare
+4f900a4e,8d2df8ab,Taylor-Allen,a34c7907-eb7,3e909547,HMO
+17cc0daa,8dc91bbb,Anderson LLC,d8afec9c-7d0,1d66146d,Medicaid
+174fab3b,8dca5622,Taylor-Allen,037e550e-a69,c9411b70,Medicaid
+bc5e555c,8dd28681,Taylor-Allen,2680648f-6f8,b30cea07,Medicare
+3b6fbb9c,8e58d42f,"Washington, Johnson and Guzman",7b411ac7-94a,926b4df6,PPO
+30d7857d,8e78937c,Nichols and Sons,41a75739-079,352e6fbc,PPO
+66920cd8,8f612eab,Page and Sons,2cbafada-a4d,00656224,PPO
+e9b25756,901f0948,Anderson LLC,59838c0b-9b0,21eac8c2,Medicare
+ccc6760d,90543e51,Nichols and Sons,7eed61ac-039,86e8a6ba,PPO
+9257b6a6,9097caa9,"Washington, Johnson and Guzman",5ed9bc23-658,a12550e8,Medicaid
+97d4ebd9,91048193,Taylor-Allen,0b3f4164-f5b,01d92a86,Medicaid
+cc9b36b6,91c7c0d0,Taylor-Allen,f8d902a4-983,dfa1eaff,Medicare
+02031668,921afd5a,Page and Sons,f77989b1-9a6,25471328,Medicaid
+561d8b53,9328c6c2,"Washington, Johnson and Guzman",2f9dfd7d-3e7,2712690b,Medicare
+a85c6925,938f3876,Taylor-Allen,2846388f-d46,1cca684a,PPO
+d80f629e,93943dea,Taylor-Allen,620cebe9-164,17b0aac0,Medicare
+32ad3d49,93c782ca,Taylor-Allen,3d1f9552-87f,93aae59a,HMO
+bb2643fb,9414bb87,"Washington, Johnson and Guzman",3d7b5f14-6a6,1197b858,PPO
+d55a2a7a,95093584,Taylor-Allen,f2702d2d-cf8,1a136a19,HMO
+b90e9cc4,959302de,"Washington, Johnson and Guzman",0e157b14-a5d,aac15cc2,HMO
+be308482,976df176,"Washington, Johnson and Guzman",06afd8da-599,ab250d04,HMO
+3b6e7fd9,97943c29,Page and Sons,67ec19d6-75e,5bf7c935,Medicare
+70c981d8,97c1295c,"Washington, Johnson and Guzman",8e8a6baa-c3d,d82dd0fa,Medicaid
+9ec5f998,97c73005,"Washington, Johnson and Guzman",2056a976-698,80f361ef,PPO
+c6ca3a19,97f5545e,Anderson LLC,ff5076ad-68d,7564e9dc,Medicare
+0e30e1b9,9820cb93,Taylor-Allen,a6c10d78-ebb,8a75546d,PPO
+c78a075c,986bff99,Anderson LLC,abe674d8-9ba,f404d263,HMO
+410d60be,987252e3,Page and Sons,cb587743-7e9,5efe5403,Medicare
+72973e29,98d59740,Page and Sons,00464de5-8c9,895279ab,HMO
+fa13b80e,9b36462e,Anderson LLC,b0b8214e-f75,32f8f569,Medicare
+e1afadb2,9bba4921,"Washington, Johnson and Guzman",b6a02619-3c6,63681191,PPO
+ab38b1ab,9df3e9bd,Page and Sons,e6335186-233,0c872f4d,Medicaid
+8f343053,9e30c57d,Page and Sons,405eda38-9d8,e2ac3f36,HMO
+c7fda31e,9ecf6546,Nichols and Sons,7691c337-df4,59a8c876,HMO
+3acf50f0,9f75d179,Taylor-Allen,fb89bf0f-aca,e5e0c604,Medicaid
+c8f5af6e,a10b5a91,Page and Sons,4488a277-ea7,a2fe4a5f,PPO
+22bd8e30,a155f752,Taylor-Allen,a1d18126-97a,c8b9bb72,Medicaid
+c1c39d32,a33c4f8b,Anderson LLC,c821cb04-7c1,205757db,PPO
+af1f8b9b,a4142b66,Page and Sons,b8fdc2f0-6b2,d7af97cf,PPO
+98a783f2,a423a76f,Anderson LLC,e1fea639-fa9,12525503,HMO
+4dbfcb9c,a4273895,Page and Sons,77d1af95-e3c,58d0cfa8,Medicare
+6f9e89bf,a4d25de0,"Washington, Johnson and Guzman",3186045c-219,bb9090a8,Medicaid
+d54cedb4,a5044fbf,"Washington, Johnson and Guzman",175669ff-50a,00dd9b2c,PPO
+8b30dccf,a51dbf18,Anderson LLC,b37e1275-93b,7e00dc8a,HMO
+41712c23,a5c28492,Nichols and Sons,0ed82c4b-b3a,6d581d35,PPO
+b59f4844,a5ce37b8,Nichols and Sons,f016b2a1-5f0,8f0a3706,Medicaid
+5b374198,a5e2b61f,Nichols and Sons,6d6a685d-30f,337bd061,Medicaid
+390df723,a6391e31,Taylor-Allen,ba0b06ea-eb5,0d0f2e1e,PPO
+bf17294b,a64a3bb4,Anderson LLC,f89251b6-abb,4f9d7506,HMO
+817e0700,a74a7a7b,Taylor-Allen,7431e46f-2d9,d0e018bc,Medicaid
+e19ffda9,a8edc790,"Washington, Johnson and Guzman",b31e2c9c-558,540eb580,PPO
+ac4dd05b,a8faeb14,Anderson LLC,a48e5b38-2c4,762ad1d7,Medicaid
+25a930d4,a9462576,Nichols and Sons,ff41cd9a-66c,38294a03,Medicare
+4ac01020,aa2b8d5c,"Washington, Johnson and Guzman",23a9e7de-cd3,d5e23447,HMO
+89962583,aa7efd1f,Page and Sons,3945b77d-733,42e71688,PPO
+1118e83f,aae5c1f2,"Washington, Johnson and Guzman",0111a88f-2b8,c0a08435,Medicaid
+a5491277,ab18299f,Page and Sons,06b3ee9e-02a,2a0722b1,PPO
+9fa3a34b,ab3e25de,"Washington, Johnson and Guzman",b7093f2f-680,5cb31c95,Medicare
+6b5644d8,abb90e00,"Washington, Johnson and Guzman",ca02aaa6-ce0,cb33c78b,PPO
+00e58d81,acc5b119,"Washington, Johnson and Guzman",2ad4505f-600,5ab3d833,PPO
+76b67451,ad38835e,"Washington, Johnson and Guzman",e80a86cf-bc7,98cae043,Medicare
+16406fcc,ad3e39fd,"Washington, Johnson and Guzman",c3549853-88d,4bea2565,HMO
+50974303,ae1fbc37,Anderson LLC,f82cb996-f41,e34e33bc,HMO
+318ce8b1,ae347785,Page and Sons,9f994229-5b5,605d9967,PPO
+79d640ed,ae751169,Page and Sons,b41a9f96-707,fed651e3,PPO
+b94af5f8,af718b0e,"Washington, Johnson and Guzman",9ded508c-0b6,a8765e0b,Medicare
+3046c804,afe94615,Page and Sons,047eb0c8-73e,95ab57b2,HMO
+0ce8c01f,b01896cf,Anderson LLC,4b43f7eb-b77,7cfc6f2c,PPO
+13ae9650,b02a34cd,Nichols and Sons,befe6e34-64c,070f6fa4,HMO
+f285cd2d,b184b8b9,Anderson LLC,d14a5a60-63b,109548de,Medicare
+eebc78e4,b1c003ab,Page and Sons,fb3fae24-a93,4db184ad,Medicaid
+e02dc8f0,b1c06ba3,"Washington, Johnson and Guzman",afc064bb-8aa,1e0339b3,Medicare
+81cf51e5,b236d49f,Nichols and Sons,7e7e4c24-959,712f4731,Medicaid
+66329f49,b32f8be8,Nichols and Sons,de6aca04-8dc,cfed7052,PPO
+23f2be13,b39595dd,Taylor-Allen,9b857f25-839,efca89a0,Medicaid
+e526a907,b3a01c8c,Page and Sons,b486ee55-26f,d3cd643d,HMO
+9a3d189a,b3e010d3,Taylor-Allen,5ffe8a3e-f4f,4d85ee0f,PPO
+940a5e5e,b49d00d8,Page and Sons,1a79c5c6-9fd,1e6201c2,HMO
+8de416ba,b4d2901c,Taylor-Allen,fce52721-1c7,81598d6e,Medicare
+be7580d7,b5454b60,Anderson LLC,34e1586b-cb8,67a53442,PPO
+2c842c39,b589f98d,Anderson LLC,1cc892e4-033,0da0e6e0,PPO
+295d0381,b5ee2fe7,"Washington, Johnson and Guzman",32353d8e-2ea,02062445,HMO
+2a164ea3,b6292282,Page and Sons,017e1a13-cfa,2d4671bc,PPO
+5b74d96f,b674f29e,Taylor-Allen,0afb13fe-55d,38d4ca13,Medicare
+f900774c,b689bf7a,"Washington, Johnson and Guzman",55e9b70a-9e1,0ca3aba3,Medicaid
+366dd456,b6d0802f,Anderson LLC,df4043db-895,85443ed5,Medicaid
+f127ec78,b715ad03,Taylor-Allen,bcbc9541-fde,4af6ffcc,Medicare
+5fef5cf8,b73dec1e,Nichols and Sons,878a0ed1-e13,692e79e5,Medicaid
+87ce2ebb,b78cfe4e,Nichols and Sons,f9202cdb-be4,5d3c893d,Medicaid
+e4b0a178,b797bbb7,Page and Sons,3107726c-f5b,4cb62d2f,HMO
+c0acb281,b8347cb8,Anderson LLC,9f9119ce-b2d,e8821e90,PPO
+909307eb,b88aa8ce,Nichols and Sons,4047f50a-68c,be03c46b,Medicare
+cfee561a,b8eb3599,Nichols and Sons,013e8dcd-d8b,1261761e,Medicaid
+84a7d1dd,b90b9716,Page and Sons,5d7c7dd5-ca2,e90e3cbb,HMO
+33789bf0,b92046ad,Anderson LLC,04432a21-b2b,941fa4c3,HMO
+fcbbe01b,b99a0cf2,Taylor-Allen,524fe5c2-788,dbf0a7e7,HMO
+7e8d6c30,ba987ae1,Taylor-Allen,c6c00708-0c4,06c16b5e,HMO
+bc3b599c,bc2134dc,Anderson LLC,15728434-6c9,7780d3e5,HMO
+06ae6853,bc31140a,Taylor-Allen,856267e6-c7d,9df21034,Medicaid
+8ba91fd0,bc48f8f3,"Washington, Johnson and Guzman",ea6067a8-a39,de8d71ac,Medicaid
+40e15369,bd195214,Nichols and Sons,e2b468d8-e04,2012de34,HMO
+188dc1db,bd875ad0,Taylor-Allen,953a25f3-417,882c7325,Medicare
+b1dd8939,bda425a4,Nichols and Sons,248f656f-ceb,cf75cd1f,Medicare
+0d3f75a0,bdfd677e,Taylor-Allen,cd0906bd-853,10b8a8fe,Medicaid
+c502388a,beb5117f,Taylor-Allen,2e94a31c-e47,fca37111,PPO
+37768a26,bf23cf14,"Washington, Johnson and Guzman",3e013f96-813,f49c2e36,Medicare
+3bb55f3c,bf8ff024,Taylor-Allen,27d56d6c-88d,2163d26a,Medicare
+748a6d6a,bfa020f5,Taylor-Allen,8152005a-9d4,72e4e8e9,HMO
+62fcdd3e,bfb71dc2,"Washington, Johnson and Guzman",0337ebd5-275,593e810f,Medicaid
+de958563,bfefa16d,Taylor-Allen,ece06965-4ea,ec766095,HMO
+b84b7af7,c029313e,Taylor-Allen,d2d89fc5-c6b,47aabb4a,PPO
+ec4cf9a6,c037a29c,Page and Sons,a8298c09-0f4,2e580048,PPO
+e2fcb5ae,c06a69d0,"Washington, Johnson and Guzman",b6a60340-437,b00f4014,Medicare
+63ca803b,c09e8fcc,Page and Sons,5482810f-1bd,ec5018a6,PPO
+9143586e,c0d725b0,Nichols and Sons,3d8470e0-c89,1b0e4ff9,Medicaid
+70067b99,c345413f,"Washington, Johnson and Guzman",6518171a-7c7,a38994a8,HMO
+fce4028a,c4774a32,"Washington, Johnson and Guzman",38e4803b-c11,d3e2848a,HMO
+40be811d,c47e2f89,"Washington, Johnson and Guzman",adf61e7a-f58,33aea5c2,HMO
+c7f7a91b,c4e2f355,Page and Sons,f0d1d4a0-ca5,e51b19a9,PPO
+5021a44f,c5116cca,"Washington, Johnson and Guzman",30d80e46-7e8,e0ffce93,HMO
+0eda5683,c5701b58,Anderson LLC,bd0e3392-82f,fee3de85,Medicaid
+6d78752a,c57aae9f,Page and Sons,60494a94-e35,5bc75bfe,HMO
+5d619e25,c57d3cee,"Washington, Johnson and Guzman",7bb429d5-ab9,5425ae64,HMO
+0fd9526a,c636c145,"Washington, Johnson and Guzman",26c8eaa8-185,2eefb76d,Medicare
+a1ae14c3,c6561088,Page and Sons,57b50103-673,6dd51422,PPO
+25229539,c6995bb3,Taylor-Allen,cf3806b8-195,cf2e2b55,PPO
+c9c03000,c7343254,Page and Sons,ead0f7d4-d60,f8b9ae05,Medicare
+b356d96f,c7568368,"Washington, Johnson and Guzman",e9093431-df8,1e4c0c65,PPO
+b5f3da39,c81e831f,Taylor-Allen,0a1962ce-ac9,c06a80c2,HMO
+886bf700,c9dbe65c,Taylor-Allen,fe613182-0f8,5e47473a,PPO
+c34ab00b,ca122776,"Washington, Johnson and Guzman",07b11434-78c,de1c02f7,Medicare
+9109d01e,ca4ae6ae,"Washington, Johnson and Guzman",c0e44d43-586,68c4f7a7,Medicare
+3bf60a47,cb2cc3c0,Nichols and Sons,0e6fc672-a72,780db6f3,PPO
+cd80b868,cb7dee30,"Washington, Johnson and Guzman",741aa7e4-7dd,a302cea7,Medicare
+b6b42649,cb7e71a7,Page and Sons,1a15855c-8ab,9d7c868d,Medicare
+6537273e,cb9ff65a,Taylor-Allen,ec000d42-c45,e406a484,Medicare
+5433ea35,cc8d99b5,Nichols and Sons,810702d9-ec9,0e954f81,Medicaid
+b1271536,ce17d73c,Taylor-Allen,d9c04ff2-054,0d5b9403,Medicaid
+9b9929fe,ce226bc2,Nichols and Sons,798d07ab-2cd,3a403933,HMO
+156d3699,ce26d053,Taylor-Allen,438da18f-cf4,7a8a99b9,PPO
+e029f4c1,ce809863,Taylor-Allen,cd52e243-260,6d82d566,HMO
+548a73b0,cee33a40,Page and Sons,88f3dc2a-12b,4eb29307,PPO
+c18cbc4e,d0045bb1,Nichols and Sons,e4badd1c-427,89fe3b98,PPO
+b28ea49a,d0ea1f49,Anderson LLC,6380d699-68c,b31a951a,Medicaid
+085a51d4,d0ebda1e,Taylor-Allen,eac9c11d-7c7,f955a43a,Medicaid
+4eaeb0ce,d2337326,Anderson LLC,bf2dc060-396,de4a0bc0,Medicaid
+5166dc66,d26a283a,Anderson LLC,250bd36b-f6f,94857b92,HMO
+9bfc2493,d28e036b,Nichols and Sons,5447cec0-29a,102db865,Medicaid
+1d5a8ccd,d2d7e78f,Anderson LLC,bf76264b-6ee,7bc5ea0d,HMO
+f2396852,d3544333,Nichols and Sons,8f0a8ff5-ad3,ef74200f,Medicaid
+46eb8bf1,d36e1170,"Washington, Johnson and Guzman",c875da30-3c0,d84857cf,PPO
+1d8bc563,d3fdd5dc,Taylor-Allen,d2dbdb74-c35,314d47ca,HMO
+42ab14f7,d44921d4,"Washington, Johnson and Guzman",47ccfaff-d30,535e8200,Medicaid
+0405e6e9,d47dfec8,Page and Sons,314552dc-113,d1435925,HMO
+6a651194,d4ba7e8b,"Washington, Johnson and Guzman",823481d2-b5f,6b25609b,HMO
+7bf3affd,d5741cc8,Taylor-Allen,30efdf91-1e3,7f622724,Medicaid
+1e185fef,d577d72e,"Washington, Johnson and Guzman",a4c03923-a1a,3534c480,HMO
+b2f7cf43,d5a61a63,Taylor-Allen,0f499a60-f8d,efbd1f57,PPO
+44943591,d6d0e764,Anderson LLC,c7832095-3f0,7c2d53f9,PPO
+63b0d88f,d7864643,Anderson LLC,5cb0734e-f9d,25ad5537,HMO
+ec1dc3fc,d851e644,Taylor-Allen,f8f31110-bde,35ed1a43,Medicaid
+74cda315,d85c9cfc,Page and Sons,30bbaea5-625,2a26f17d,PPO
+920d34e5,d89f2130,Nichols and Sons,f2f5637f-8ac,0dafb607,HMO
+90765ed5,d8dcd5a0,Page and Sons,84fdb447-461,0c6e4553,HMO
+a7333dcc,d8ffc510,Taylor-Allen,2a3e968d-d74,4f7c6367,Medicaid
+1fac7a15,d902ac74,Taylor-Allen,7affccb0-8c2,61dccc44,Medicaid
+b8e5c663,d9083ba3,Nichols and Sons,f43e3dc8-6e1,ef4d8f15,HMO
+880baf9c,d9e71289,Page and Sons,df251d30-317,d466f906,HMO
+911d4dd8,da23cca8,Anderson LLC,f4b81de6-b43,ef2d38a6,HMO
+553f3c2b,da506ada,Nichols and Sons,8c3245c4-f21,22e479d6,Medicaid
+baec6b13,dbe19f73,Taylor-Allen,09d9f226-a24,481a12c4,Medicare
+6afd8e62,dc16aff5,Nichols and Sons,c1e3d47c-729,a3e14f86,HMO
+77ab5ae2,dc27e37d,Page and Sons,525de2bd-736,f9d82d0e,Medicare
+3e6a1494,dc50e8a8,Nichols and Sons,8570d767-fac,65b8e3a4,Medicare
+0e685600,de93504e,Nichols and Sons,78085492-1c9,b78a2b48,HMO
+a3b289b7,de9ab9a8,Page and Sons,f427aa1f-15f,50cb1063,HMO
+742c367e,df0d2166,Taylor-Allen,02ac9b67-720,13f78f31,HMO
+4db44228,df3ed332,Taylor-Allen,0ef5137a-318,3f0d9240,HMO
+be33bb3d,df4f4b71,"Washington, Johnson and Guzman",a4502482-9ea,027c14a7,HMO
+1473f6d9,df5dff95,Nichols and Sons,55ef3c6f-507,8c3515fd,Medicaid
+342abeb4,e009c78b,Page and Sons,9c52b978-768,6a815379,HMO
+69808483,e082b58c,Nichols and Sons,dbe7d7ee-1d8,79fe66d5,Medicaid
+fa36c1e5,e0f09512,Anderson LLC,ef4e0a88-f65,8769b9ce,PPO
+d2b817f6,e0f4b68f,"Washington, Johnson and Guzman",1a86d932-5f5,a065dff2,Medicaid
+d98a2d8c,e158376d,"Washington, Johnson and Guzman",09fbc3ff-b9c,f3293bd7,Medicaid
+e46d5c45,e2251a18,Anderson LLC,b424f11a-52b,d4fabc69,PPO
+71168b25,e2a5e8ef,Page and Sons,912b8301-5e8,c3513956,Medicare
+7c0e475a,e2ec5853,Anderson LLC,9aa8bdda-d5c,6d0ffbcc,HMO
+dd5e19fb,e3cd48df,Anderson LLC,2f404560-186,87128b7d,Medicaid
+c4819ba9,e3f930dd,Anderson LLC,09225429-ef0,963fde6c,Medicare
+68f1da1e,e45f0f8b,Taylor-Allen,a6347bef-f58,6cdb503d,HMO
+af98c28f,e4a9389a,Taylor-Allen,7ec7c0d1-fce,7c210f31,Medicare
+702a8034,e598acf9,"Washington, Johnson and Guzman",4c08b772-eb0,a85f43c5,Medicare
+90c5639a,e5aaacd6,"Washington, Johnson and Guzman",68c03e3b-37a,7691a076,HMO
+2a0b8229,e65d0511,Page and Sons,42533027-fa7,0c84efe7,HMO
+6f5a2c7a,e72da05c,Anderson LLC,e658e8ec-5b8,36f6f4d0,PPO
+c401c83a,e72df48f,Nichols and Sons,c28de7d3-84c,baa2eace,HMO
+697b62eb,e76364c0,"Washington, Johnson and Guzman",e1d827d0-179,b92339a2,Medicaid
+6efcc095,e79fbb58,Anderson LLC,fcd5d4b5-546,cd967c53,HMO
+057365f2,e7a97e84,Nichols and Sons,f6329cee-7fd,ad07594f,PPO
+02c794a7,e7dc9d8c,Page and Sons,1d5450ef-def,6ba3e2d2,Medicare
+68314538,e8fded23,Page and Sons,e636ef57-29d,ffcd1882,Medicare
+ab1edfb6,e8ffb1bb,Nichols and Sons,401d4847-9c9,c5dac9a2,Medicaid
+7af3bb18,e91a86df,Taylor-Allen,f93a6387-3e7,592ed8bb,Medicaid
+cff5c1c4,e953bb46,Page and Sons,5074bd15-210,7cc7de00,Medicare
+9e88b8aa,ea4cd782,Taylor-Allen,93c75606-429,fb10f976,Medicaid
+6f31bd51,ea609223,Taylor-Allen,5518ae72-236,927d8289,HMO
+11c4eb83,eb400541,Nichols and Sons,4401b40b-44c,2bd51efe,Medicare
+c6838f11,eb5676b4,Taylor-Allen,00e98bac-35a,befb199a,Medicaid
+e71968e5,ebe8568b,"Washington, Johnson and Guzman",49524023-d29,0c7cbe11,PPO
+b1a5be9a,ec9fa165,Anderson LLC,42c7e8ca-6a0,6c725b4d,HMO
+9ae532fc,ed198f87,"Washington, Johnson and Guzman",f54d46ae-0c1,42cfd212,Medicare
+930e840c,ee0d6f2b,Taylor-Allen,a5f5f47d-e3c,19a517bd,Medicare
+9d6d97ae,eed0f0af,Page and Sons,929a2cf6-2a0,21009616,PPO
+29a4c8c7,eeea6e0c,Page and Sons,78538853-a68,6ec93001,Medicare
+13f335b6,ef143c63,"Washington, Johnson and Guzman",bf811f0e-9c8,edce9cda,HMO
+0051aa10,f046bde3,Anderson LLC,b9e49866-844,a98720e4,Medicare
+584b26e5,f08173c5,Taylor-Allen,80db58f8-3c0,60f2a492,HMO
+f5c22cce,f086a818,Nichols and Sons,aa6852ae-631,5a72ad1d,Medicaid
+88b29764,f1159310,"Washington, Johnson and Guzman",4be30247-ea5,bead2dc0,HMO
+6f8fa46b,f13599f3,"Washington, Johnson and Guzman",4da4ed36-cb9,ec1beaaa,Medicaid
+3fc0842b,f1ba52b6,Page and Sons,2ed19b0d-4ea,49f90da6,HMO
+f589bacc,f22c8626,Taylor-Allen,c80badcd-a33,2e40ad5e,PPO
+3db8d583,f23576c0,Anderson LLC,1c47fb32-a12,e5f8a807,Medicare
+8eb5a988,f2a418e2,Nichols and Sons,89f93eec-e66,6c3c3137,Medicare
+86dc0567,f35487ce,Page and Sons,887a4879-7c1,eec8e86f,Medicaid
+bee03e81,f3a3e940,Page and Sons,e8978bb5-e45,f318fc77,Medicaid
+52f6f0cc,f3fc5b25,Page and Sons,18aabc6d-fc4,d0a7072c,Medicaid
+2c1657d2,f43aa66f,Taylor-Allen,9e5424f8-fb6,4af3e5c1,Medicaid
+6a0c7068,f43f029b,Taylor-Allen,08d2dfab-18f,5799c097,PPO
+b4625ab7,f43fb153,Anderson LLC,8740e126-8be,9dfce343,PPO
+f82215e9,f4467cbe,Nichols and Sons,01801a64-232,b0d11455,PPO
+d1a3ea04,f4618ef6,Nichols and Sons,1b408f73-efd,9e5a5567,HMO
+b64e2d79,f4695597,"Washington, Johnson and Guzman",5a3264ff-511,eeddf444,HMO
+11ebf72b,f4af733d,Page and Sons,cdba3587-276,fb520468,PPO
+208ca160,f4d0c5d6,Taylor-Allen,e8802185-22c,e720fda1,Medicare
+00d6a0d3,f598d0b2,Page and Sons,c8c5f12c-885,3e5b42a6,Medicare
+31538c4f,f5fdaddf,Taylor-Allen,fcfde437-731,18a1dd54,Medicaid
+5d6fbd74,f62eb579,"Washington, Johnson and Guzman",016b570d-a0e,04c43c20,PPO
+3d354940,f6c36299,Taylor-Allen,dd370e53-5b3,2ed86d9f,Medicare
+0ebff69e,f755a4d7,"Washington, Johnson and Guzman",186c79a1-854,a748727a,HMO
+8847ebbc,f75a8998,Anderson LLC,0e1a4c08-92e,281b02bb,HMO
+2750786f,f7c62164,"Washington, Johnson and Guzman",06a9e691-5fb,bde1759f,PPO
+5486608e,f8a98386,Taylor-Allen,c750c881-24f,2f179186,PPO
+fefccca6,f8afcf2e,Nichols and Sons,6208d696-d83,9618cc7e,Medicaid
+e19e3b68,f8e827da,Page and Sons,07db853c-360,9507ee99,HMO
+960a687d,f958e0e5,"Washington, Johnson and Guzman",ec4cf550-150,9ff63ce7,PPO
+2dbb2702,f966e0e6,Taylor-Allen,5a401104-316,6187f84a,PPO
+16134937,f969d6ef,"Washington, Johnson and Guzman",ad29198d-894,f58c38e9,HMO
+d2f2b60b,f9724de7,"Washington, Johnson and Guzman",532252f6-e78,bb3813ae,HMO
+4ff6be61,f9b01370,"Washington, Johnson and Guzman",a95b7704-d69,aa2a7718,PPO
+621b9e09,f9da71d8,Taylor-Allen,f0e7ecea-06a,40542c91,Medicare
+95e2705a,fb550afa,Nichols and Sons,51b3c81c-f8f,8d563952,Medicare
+e04e7851,fc09c30b,Anderson LLC,854f9702-243,6528233f,HMO
+2a92f527,fd38f40c,Taylor-Allen,701bdf94-668,49618815,PPO
+4d2dd276,fd6f5524,Nichols and Sons,dea5df07-dff,78d73fb7,Medicare
+2101c539,fd7ddfc6,"Washington, Johnson and Guzman",b8fe13c8-b31,f56f444c,HMO
+49b8da1a,fd982005,Nichols and Sons,2d109f1f-bdb,0a5605bb,PPO
+5af80ca1,fdd4537e,Anderson LLC,4228e07b-05e,4f841756,PPO
+6d1a90f4,fe1e1a07,Nichols and Sons,7f9d8599-e43,ed6bdf69,PPO
+c466a21c,ff5a4616,Page and Sons,e62f6fb1-b91,f8320a6b,Medicare

@@ -1,0 +1,550 @@
+location_id,clinic_name,room_number
+0,"Johnson, Alvarez and Rice",934
+1,"Johnson, Alvarez and Rice",696
+2,"Downs, Morgan and Lopez",182
+3,"Downs, Morgan and Lopez",925
+4,Wilson-Smith,240
+5,"Johnson, Alvarez and Rice",389
+6,"Downs, Morgan and Lopez",730
+7,"Hartman, Nichols and Coleman",214
+8,"Hartman, Nichols and Coleman",306
+9,"Downs, Morgan and Lopez",784
+10,"Johnson, Alvarez and Rice",186
+11,Wilson-Smith,614
+12,Wilson-Smith,501
+13,"Hartman, Nichols and Coleman",745
+14,"Downs, Morgan and Lopez",206
+15,"Downs, Morgan and Lopez",739
+16,"Johnson, Alvarez and Rice",345
+17,"Johnson, Alvarez and Rice",819
+18,"Johnson, Alvarez and Rice",932
+19,"Hartman, Nichols and Coleman",250
+20,"Johnson, Alvarez and Rice",760
+21,Wilson-Smith,512
+22,"Johnson, Alvarez and Rice",438
+23,"Johnson, Alvarez and Rice",514
+24,"Downs, Morgan and Lopez",235
+25,"Hartman, Nichols and Coleman",414
+26,Wilson-Smith,239
+27,"Johnson, Alvarez and Rice",937
+28,"Hartman, Nichols and Coleman",206
+29,"Downs, Morgan and Lopez",452
+30,"Hartman, Nichols and Coleman",799
+31,"Johnson, Alvarez and Rice",659
+32,"Downs, Morgan and Lopez",499
+33,"Downs, Morgan and Lopez",908
+34,"Downs, Morgan and Lopez",363
+35,Wilson-Smith,730
+36,"Downs, Morgan and Lopez",550
+37,"Downs, Morgan and Lopez",939
+38,Wilson-Smith,687
+39,"Downs, Morgan and Lopez",959
+40,"Hartman, Nichols and Coleman",422
+41,"Downs, Morgan and Lopez",328
+42,"Johnson, Alvarez and Rice",133
+43,"Hartman, Nichols and Coleman",308
+44,"Downs, Morgan and Lopez",346
+45,"Hartman, Nichols and Coleman",649
+46,"Downs, Morgan and Lopez",813
+47,"Downs, Morgan and Lopez",700
+48,Wilson-Smith,227
+49,"Johnson, Alvarez and Rice",737
+50,"Downs, Morgan and Lopez",487
+51,"Downs, Morgan and Lopez",537
+52,"Johnson, Alvarez and Rice",415
+53,"Downs, Morgan and Lopez",742
+54,"Johnson, Alvarez and Rice",291
+55,"Hartman, Nichols and Coleman",741
+56,"Johnson, Alvarez and Rice",143
+57,Wilson-Smith,681
+58,"Johnson, Alvarez and Rice",654
+59,Wilson-Smith,723
+60,"Johnson, Alvarez and Rice",586
+61,"Hartman, Nichols and Coleman",503
+62,"Johnson, Alvarez and Rice",859
+63,Wilson-Smith,541
+64,"Johnson, Alvarez and Rice",464
+65,"Downs, Morgan and Lopez",848
+66,"Hartman, Nichols and Coleman",532
+67,"Johnson, Alvarez and Rice",861
+68,"Johnson, Alvarez and Rice",240
+69,Wilson-Smith,301
+70,"Downs, Morgan and Lopez",856
+71,"Hartman, Nichols and Coleman",903
+72,"Johnson, Alvarez and Rice",640
+73,"Downs, Morgan and Lopez",965
+74,Wilson-Smith,557
+75,Wilson-Smith,893
+76,"Downs, Morgan and Lopez",732
+77,"Downs, Morgan and Lopez",780
+78,"Downs, Morgan and Lopez",360
+79,Wilson-Smith,324
+80,"Downs, Morgan and Lopez",999
+81,"Johnson, Alvarez and Rice",919
+82,"Johnson, Alvarez and Rice",888
+83,"Hartman, Nichols and Coleman",800
+84,"Hartman, Nichols and Coleman",976
+85,Wilson-Smith,447
+86,"Johnson, Alvarez and Rice",567
+87,"Hartman, Nichols and Coleman",160
+88,Wilson-Smith,924
+89,"Johnson, Alvarez and Rice",339
+90,"Hartman, Nichols and Coleman",282
+91,"Downs, Morgan and Lopez",596
+92,Wilson-Smith,220
+93,Wilson-Smith,376
+94,"Hartman, Nichols and Coleman",367
+95,Wilson-Smith,242
+96,"Johnson, Alvarez and Rice",626
+97,"Hartman, Nichols and Coleman",245
+98,"Downs, Morgan and Lopez",740
+99,"Johnson, Alvarez and Rice",783
+100,"Johnson, Alvarez and Rice",332
+101,"Johnson, Alvarez and Rice",165
+102,"Johnson, Alvarez and Rice",840
+103,"Hartman, Nichols and Coleman",510
+104,"Downs, Morgan and Lopez",519
+105,"Hartman, Nichols and Coleman",359
+106,"Downs, Morgan and Lopez",197
+107,"Downs, Morgan and Lopez",847
+108,"Johnson, Alvarez and Rice",724
+109,"Hartman, Nichols and Coleman",881
+110,"Downs, Morgan and Lopez",394
+111,"Downs, Morgan and Lopez",230
+112,"Downs, Morgan and Lopez",409
+113,"Downs, Morgan and Lopez",787
+114,"Johnson, Alvarez and Rice",365
+115,"Johnson, Alvarez and Rice",285
+116,Wilson-Smith,826
+117,Wilson-Smith,876
+118,"Downs, Morgan and Lopez",778
+119,Wilson-Smith,314
+120,"Downs, Morgan and Lopez",805
+121,"Johnson, Alvarez and Rice",733
+122,"Hartman, Nichols and Coleman",461
+123,"Johnson, Alvarez and Rice",444
+124,"Johnson, Alvarez and Rice",873
+125,"Johnson, Alvarez and Rice",798
+126,"Johnson, Alvarez and Rice",108
+127,Wilson-Smith,910
+128,Wilson-Smith,442
+129,"Hartman, Nichols and Coleman",486
+130,"Johnson, Alvarez and Rice",490
+131,"Johnson, Alvarez and Rice",622
+132,"Downs, Morgan and Lopez",376
+133,"Hartman, Nichols and Coleman",633
+134,"Downs, Morgan and Lopez",134
+135,Wilson-Smith,934
+136,"Johnson, Alvarez and Rice",202
+137,"Downs, Morgan and Lopez",457
+138,Wilson-Smith,749
+139,"Johnson, Alvarez and Rice",788
+140,"Johnson, Alvarez and Rice",199
+141,"Hartman, Nichols and Coleman",731
+142,"Downs, Morgan and Lopez",937
+143,Wilson-Smith,619
+144,"Johnson, Alvarez and Rice",554
+145,Wilson-Smith,112
+146,"Johnson, Alvarez and Rice",786
+147,Wilson-Smith,340
+148,"Johnson, Alvarez and Rice",229
+149,Wilson-Smith,432
+150,"Johnson, Alvarez and Rice",448
+151,"Downs, Morgan and Lopez",606
+152,"Johnson, Alvarez and Rice",799
+153,"Johnson, Alvarez and Rice",286
+154,"Hartman, Nichols and Coleman",600
+155,"Johnson, Alvarez and Rice",963
+156,"Hartman, Nichols and Coleman",566
+157,"Johnson, Alvarez and Rice",367
+158,Wilson-Smith,408
+159,"Hartman, Nichols and Coleman",955
+160,"Johnson, Alvarez and Rice",260
+161,"Hartman, Nichols and Coleman",822
+162,"Johnson, Alvarez and Rice",911
+163,"Downs, Morgan and Lopez",431
+164,"Johnson, Alvarez and Rice",498
+165,"Hartman, Nichols and Coleman",883
+166,"Downs, Morgan and Lopez",592
+167,"Johnson, Alvarez and Rice",665
+168,"Downs, Morgan and Lopez",132
+169,"Hartman, Nichols and Coleman",231
+170,"Downs, Morgan and Lopez",949
+171,"Hartman, Nichols and Coleman",467
+172,"Hartman, Nichols and Coleman",349
+173,Wilson-Smith,177
+174,"Hartman, Nichols and Coleman",323
+175,Wilson-Smith,630
+176,Wilson-Smith,624
+177,"Downs, Morgan and Lopez",329
+178,"Downs, Morgan and Lopez",594
+179,"Johnson, Alvarez and Rice",830
+180,"Johnson, Alvarez and Rice",748
+181,"Downs, Morgan and Lopez",377
+182,"Downs, Morgan and Lopez",967
+183,"Johnson, Alvarez and Rice",232
+184,"Downs, Morgan and Lopez",952
+185,Wilson-Smith,586
+186,"Hartman, Nichols and Coleman",128
+187,"Johnson, Alvarez and Rice",257
+188,"Hartman, Nichols and Coleman",747
+189,"Johnson, Alvarez and Rice",885
+190,Wilson-Smith,633
+191,"Downs, Morgan and Lopez",430
+192,Wilson-Smith,230
+193,"Hartman, Nichols and Coleman",257
+194,"Hartman, Nichols and Coleman",735
+195,"Hartman, Nichols and Coleman",626
+196,"Hartman, Nichols and Coleman",518
+197,"Johnson, Alvarez and Rice",263
+198,"Hartman, Nichols and Coleman",426
+199,"Johnson, Alvarez and Rice",248
+200,"Hartman, Nichols and Coleman",943
+201,"Johnson, Alvarez and Rice",395
+202,"Johnson, Alvarez and Rice",525
+203,"Johnson, Alvarez and Rice",419
+204,"Hartman, Nichols and Coleman",329
+205,"Downs, Morgan and Lopez",562
+206,"Johnson, Alvarez and Rice",446
+207,"Downs, Morgan and Lopez",626
+208,"Downs, Morgan and Lopez",546
+209,"Johnson, Alvarez and Rice",590
+210,"Downs, Morgan and Lopez",755
+211,"Johnson, Alvarez and Rice",631
+212,"Hartman, Nichols and Coleman",667
+213,"Hartman, Nichols and Coleman",627
+214,Wilson-Smith,370
+215,Wilson-Smith,452
+216,"Hartman, Nichols and Coleman",759
+217,"Downs, Morgan and Lopez",506
+218,Wilson-Smith,997
+219,"Downs, Morgan and Lopez",490
+220,"Johnson, Alvarez and Rice",852
+221,"Downs, Morgan and Lopez",123
+222,"Hartman, Nichols and Coleman",153
+223,"Hartman, Nichols and Coleman",178
+224,"Downs, Morgan and Lopez",890
+225,"Hartman, Nichols and Coleman",154
+226,"Johnson, Alvarez and Rice",529
+227,"Johnson, Alvarez and Rice",856
+228,"Johnson, Alvarez and Rice",307
+229,"Downs, Morgan and Lopez",136
+230,"Hartman, Nichols and Coleman",272
+231,"Johnson, Alvarez and Rice",984
+232,"Johnson, Alvarez and Rice",598
+233,"Downs, Morgan and Lopez",690
+234,"Hartman, Nichols and Coleman",340
+235,"Hartman, Nichols and Coleman",941
+236,Wilson-Smith,211
+237,"Johnson, Alvarez and Rice",164
+238,Wilson-Smith,309
+239,"Downs, Morgan and Lopez",396
+240,Wilson-Smith,222
+241,"Johnson, Alvarez and Rice",828
+242,"Downs, Morgan and Lopez",199
+243,"Downs, Morgan and Lopez",471
+244,"Hartman, Nichols and Coleman",146
+245,"Hartman, Nichols and Coleman",271
+246,"Johnson, Alvarez and Rice",644
+247,Wilson-Smith,551
+248,"Hartman, Nichols and Coleman",333
+249,"Downs, Morgan and Lopez",736
+250,"Johnson, Alvarez and Rice",190
+251,"Downs, Morgan and Lopez",448
+252,"Hartman, Nichols and Coleman",886
+253,"Johnson, Alvarez and Rice",413
+254,"Johnson, Alvarez and Rice",223
+255,"Johnson, Alvarez and Rice",699
+256,"Downs, Morgan and Lopez",941
+257,"Downs, Morgan and Lopez",975
+258,Wilson-Smith,279
+259,"Johnson, Alvarez and Rice",176
+260,"Hartman, Nichols and Coleman",118
+261,"Johnson, Alvarez and Rice",273
+262,"Hartman, Nichols and Coleman",463
+263,"Hartman, Nichols and Coleman",763
+264,Wilson-Smith,649
+265,"Downs, Morgan and Lopez",246
+266,"Johnson, Alvarez and Rice",187
+267,"Downs, Morgan and Lopez",225
+268,"Johnson, Alvarez and Rice",129
+269,"Hartman, Nichols and Coleman",966
+270,"Johnson, Alvarez and Rice",708
+271,"Johnson, Alvarez and Rice",502
+272,Wilson-Smith,670
+273,"Johnson, Alvarez and Rice",230
+274,"Hartman, Nichols and Coleman",869
+275,Wilson-Smith,590
+276,"Johnson, Alvarez and Rice",534
+277,"Hartman, Nichols and Coleman",909
+278,"Downs, Morgan and Lopez",427
+279,"Hartman, Nichols and Coleman",908
+280,"Johnson, Alvarez and Rice",384
+281,"Johnson, Alvarez and Rice",420
+282,"Downs, Morgan and Lopez",773
+283,"Hartman, Nichols and Coleman",877
+284,"Johnson, Alvarez and Rice",250
+285,"Hartman, Nichols and Coleman",413
+286,"Johnson, Alvarez and Rice",491
+287,"Hartman, Nichols and Coleman",870
+288,"Johnson, Alvarez and Rice",211
+289,Wilson-Smith,666
+290,"Hartman, Nichols and Coleman",448
+291,"Downs, Morgan and Lopez",208
+292,"Downs, Morgan and Lopez",181
+293,Wilson-Smith,864
+294,"Hartman, Nichols and Coleman",815
+295,"Downs, Morgan and Lopez",353
+296,Wilson-Smith,107
+297,"Downs, Morgan and Lopez",126
+298,"Downs, Morgan and Lopez",863
+299,"Downs, Morgan and Lopez",743
+300,"Downs, Morgan and Lopez",781
+301,"Johnson, Alvarez and Rice",672
+302,Wilson-Smith,685
+303,"Downs, Morgan and Lopez",691
+304,"Johnson, Alvarez and Rice",682
+305,"Downs, Morgan and Lopez",143
+306,"Hartman, Nichols and Coleman",492
+307,"Hartman, Nichols and Coleman",776
+308,Wilson-Smith,676
+309,"Downs, Morgan and Lopez",831
+310,"Johnson, Alvarez and Rice",217
+311,Wilson-Smith,100
+312,"Johnson, Alvarez and Rice",302
+313,"Johnson, Alvarez and Rice",930
+314,"Hartman, Nichols and Coleman",379
+315,"Hartman, Nichols and Coleman",956
+316,Wilson-Smith,369
+317,Wilson-Smith,451
+318,Wilson-Smith,954
+319,Wilson-Smith,413
+320,"Johnson, Alvarez and Rice",997
+321,"Downs, Morgan and Lopez",449
+322,"Johnson, Alvarez and Rice",794
+323,Wilson-Smith,113
+324,"Hartman, Nichols and Coleman",989
+325,"Hartman, Nichols and Coleman",923
+326,"Downs, Morgan and Lopez",752
+327,"Hartman, Nichols and Coleman",859
+328,Wilson-Smith,887
+329,"Johnson, Alvarez and Rice",138
+330,Wilson-Smith,602
+331,Wilson-Smith,550
+332,"Johnson, Alvarez and Rice",772
+333,Wilson-Smith,236
+334,"Johnson, Alvarez and Rice",283
+335,"Johnson, Alvarez and Rice",924
+336,"Downs, Morgan and Lopez",942
+337,Wilson-Smith,102
+338,"Johnson, Alvarez and Rice",938
+339,Wilson-Smith,696
+340,Wilson-Smith,948
+341,"Downs, Morgan and Lopez",762
+342,"Hartman, Nichols and Coleman",595
+343,"Hartman, Nichols and Coleman",845
+344,Wilson-Smith,736
+345,"Hartman, Nichols and Coleman",995
+346,"Hartman, Nichols and Coleman",773
+347,"Downs, Morgan and Lopez",325
+348,Wilson-Smith,585
+349,"Johnson, Alvarez and Rice",381
+350,"Johnson, Alvarez and Rice",677
+351,"Hartman, Nichols and Coleman",818
+352,Wilson-Smith,238
+353,"Johnson, Alvarez and Rice",681
+354,Wilson-Smith,554
+355,"Downs, Morgan and Lopez",380
+356,Wilson-Smith,343
+357,Wilson-Smith,726
+358,"Hartman, Nichols and Coleman",604
+359,"Hartman, Nichols and Coleman",950
+360,"Downs, Morgan and Lopez",721
+361,"Downs, Morgan and Lopez",211
+362,"Johnson, Alvarez and Rice",423
+363,"Downs, Morgan and Lopez",715
+364,"Johnson, Alvarez and Rice",694
+365,Wilson-Smith,204
+366,"Hartman, Nichols and Coleman",766
+367,"Hartman, Nichols and Coleman",572
+368,Wilson-Smith,640
+369,"Johnson, Alvarez and Rice",157
+370,"Hartman, Nichols and Coleman",170
+371,"Downs, Morgan and Lopez",829
+372,"Johnson, Alvarez and Rice",691
+373,"Johnson, Alvarez and Rice",349
+374,"Hartman, Nichols and Coleman",449
+375,"Downs, Morgan and Lopez",576
+376,"Hartman, Nichols and Coleman",591
+377,"Downs, Morgan and Lopez",315
+378,"Hartman, Nichols and Coleman",580
+379,Wilson-Smith,673
+380,Wilson-Smith,329
+381,Wilson-Smith,237
+382,"Hartman, Nichols and Coleman",648
+383,Wilson-Smith,859
+384,"Hartman, Nichols and Coleman",838
+385,Wilson-Smith,715
+386,"Downs, Morgan and Lopez",622
+387,"Johnson, Alvarez and Rice",159
+388,Wilson-Smith,125
+389,"Downs, Morgan and Lopez",567
+390,"Hartman, Nichols and Coleman",742
+391,"Johnson, Alvarez and Rice",853
+392,Wilson-Smith,217
+393,Wilson-Smith,815
+394,"Downs, Morgan and Lopez",556
+395,Wilson-Smith,302
+396,Wilson-Smith,853
+397,"Downs, Morgan and Lopez",601
+398,"Hartman, Nichols and Coleman",767
+399,"Downs, Morgan and Lopez",586
+400,Wilson-Smith,667
+401,Wilson-Smith,418
+402,"Johnson, Alvarez and Rice",844
+403,Wilson-Smith,296
+404,Wilson-Smith,692
+405,"Downs, Morgan and Lopez",887
+406,"Johnson, Alvarez and Rice",583
+407,"Johnson, Alvarez and Rice",897
+408,"Hartman, Nichols and Coleman",695
+409,"Hartman, Nichols and Coleman",820
+410,Wilson-Smith,258
+411,Wilson-Smith,266
+412,"Hartman, Nichols and Coleman",158
+413,"Hartman, Nichols and Coleman",942
+414,"Johnson, Alvarez and Rice",877
+415,"Downs, Morgan and Lopez",440
+416,"Hartman, Nichols and Coleman",217
+417,"Johnson, Alvarez and Rice",340
+418,Wilson-Smith,898
+419,"Johnson, Alvarez and Rice",817
+420,"Downs, Morgan and Lopez",435
+421,Wilson-Smith,166
+422,Wilson-Smith,325
+423,"Johnson, Alvarez and Rice",906
+424,Wilson-Smith,520
+425,"Downs, Morgan and Lopez",411
+426,"Hartman, Nichols and Coleman",450
+427,"Downs, Morgan and Lopez",835
+428,"Downs, Morgan and Lopez",234
+429,Wilson-Smith,809
+430,"Hartman, Nichols and Coleman",631
+431,Wilson-Smith,466
+432,"Johnson, Alvarez and Rice",167
+433,Wilson-Smith,433
+434,"Downs, Morgan and Lopez",998
+435,"Hartman, Nichols and Coleman",849
+436,"Downs, Morgan and Lopez",650
+437,Wilson-Smith,154
+438,"Johnson, Alvarez and Rice",818
+439,"Johnson, Alvarez and Rice",376
+440,Wilson-Smith,987
+441,"Johnson, Alvarez and Rice",661
+442,"Hartman, Nichols and Coleman",356
+443,"Johnson, Alvarez and Rice",955
+444,"Johnson, Alvarez and Rice",470
+445,"Downs, Morgan and Lopez",710
+446,"Hartman, Nichols and Coleman",472
+447,"Downs, Morgan and Lopez",995
+448,"Hartman, Nichols and Coleman",511
+449,"Downs, Morgan and Lopez",631
+450,Wilson-Smith,468
+451,"Hartman, Nichols and Coleman",311
+452,Wilson-Smith,892
+453,"Downs, Morgan and Lopez",822
+454,"Johnson, Alvarez and Rice",715
+455,"Downs, Morgan and Lopez",932
+456,"Johnson, Alvarez and Rice",578
+457,"Johnson, Alvarez and Rice",903
+458,"Downs, Morgan and Lopez",634
+459,"Johnson, Alvarez and Rice",947
+460,Wilson-Smith,292
+461,"Hartman, Nichols and Coleman",304
+462,"Downs, Morgan and Lopez",175
+463,"Hartman, Nichols and Coleman",322
+464,"Downs, Morgan and Lopez",815
+465,Wilson-Smith,879
+466,Wilson-Smith,597
+467,"Johnson, Alvarez and Rice",355
+468,"Hartman, Nichols and Coleman",489
+469,"Johnson, Alvarez and Rice",833
+470,"Hartman, Nichols and Coleman",509
+471,"Downs, Morgan and Lopez",649
+472,"Hartman, Nichols and Coleman",984
+473,Wilson-Smith,664
+474,"Hartman, Nichols and Coleman",478
+475,"Johnson, Alvarez and Rice",335
+476,"Johnson, Alvarez and Rice",336
+477,Wilson-Smith,312
+478,"Johnson, Alvarez and Rice",146
+479,"Johnson, Alvarez and Rice",375
+480,"Hartman, Nichols and Coleman",312
+481,"Downs, Morgan and Lopez",405
+482,"Downs, Morgan and Lopez",125
+483,"Hartman, Nichols and Coleman",315
+484,"Hartman, Nichols and Coleman",816
+485,"Downs, Morgan and Lopez",443
+486,Wilson-Smith,289
+487,"Downs, Morgan and Lopez",824
+488,"Johnson, Alvarez and Rice",153
+489,"Johnson, Alvarez and Rice",931
+490,Wilson-Smith,386
+491,"Johnson, Alvarez and Rice",638
+492,"Hartman, Nichols and Coleman",210
+493,"Hartman, Nichols and Coleman",458
+494,Wilson-Smith,162
+495,"Downs, Morgan and Lopez",984
+496,"Hartman, Nichols and Coleman",471
+497,"Johnson, Alvarez and Rice",279
+498,"Johnson, Alvarez and Rice",404
+499,"Hartman, Nichols and Coleman",932
+500,"Downs, Morgan and Lopez",726
+501,"Downs, Morgan and Lopez",793
+502,Wilson-Smith,972
+503,"Hartman, Nichols and Coleman",846
+504,"Downs, Morgan and Lopez",794
+505,"Downs, Morgan and Lopez",673
+506,"Johnson, Alvarez and Rice",970
+507,"Downs, Morgan and Lopez",514
+508,"Hartman, Nichols and Coleman",964
+509,"Hartman, Nichols and Coleman",280
+510,Wilson-Smith,190
+511,Wilson-Smith,532
+512,"Johnson, Alvarez and Rice",713
+513,"Hartman, Nichols and Coleman",650
+514,"Downs, Morgan and Lopez",418
+515,"Hartman, Nichols and Coleman",115
+516,"Downs, Morgan and Lopez",777
+517,"Johnson, Alvarez and Rice",809
+518,"Hartman, Nichols and Coleman",241
+519,"Johnson, Alvarez and Rice",412
+520,"Johnson, Alvarez and Rice",767
+521,"Hartman, Nichols and Coleman",494
+522,"Johnson, Alvarez and Rice",358
+523,"Johnson, Alvarez and Rice",378
+524,"Downs, Morgan and Lopez",368
+525,"Hartman, Nichols and Coleman",985
+526,Wilson-Smith,175
+527,"Johnson, Alvarez and Rice",863
+528,Wilson-Smith,530
+529,"Hartman, Nichols and Coleman",278
+530,"Hartman, Nichols and Coleman",981
+531,Wilson-Smith,360
+532,"Hartman, Nichols and Coleman",156
+533,Wilson-Smith,712
+534,"Johnson, Alvarez and Rice",847
+535,"Downs, Morgan and Lopez",145
+536,Wilson-Smith,683
+537,"Hartman, Nichols and Coleman",938
+538,"Johnson, Alvarez and Rice",298
+539,"Johnson, Alvarez and Rice",588
+540,"Johnson, Alvarez and Rice",584
+541,"Downs, Morgan and Lopez",741
+542,"Hartman, Nichols and Coleman",828
+543,"Downs, Morgan and Lopez",897
+544,"Downs, Morgan and Lopez",613
+545,"Downs, Morgan and Lopez",854
+546,"Hartman, Nichols and Coleman",577
+547,"Hartman, Nichols and Coleman",917
+548,"Hartman, Nichols and Coleman",977

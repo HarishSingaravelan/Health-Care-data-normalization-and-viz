@@ -1,0 +1,185 @@
+provider_id,doctor_name,doctor_title,doctor_department
+1,Angela Boone,DO,Quantity surveyor
+2,William Ross,MD,Colour technologist
+3,Mike Berry,DO,Quantity surveyor
+4,Paul Huang,NP,Colour technologist
+5,Linda Olson,MD,"Pharmacist, community"
+6,Michelle Bright,MD,"Pharmacist, community"
+7,Michelle Bright,NP,Environmental consultant
+8,Linda Olson,PA,Quantity surveyor
+9,Michelle Bright,PA,Colour technologist
+10,Elizabeth Miller,PA,Acupuncturist
+11,Michelle Bright,NP,Colour technologist
+12,Elizabeth Miller,PA,Risk analyst
+13,William Ross,DO,Acupuncturist
+14,Angela Boone,NP,Colour technologist
+15,Angela Boone,NP,Quantity surveyor
+16,Michelle Bright,DO,Colour technologist
+17,Paul Huang,MD,"Pharmacist, community"
+18,Michelle Bright,DO,Risk analyst
+19,Angela Boone,NP,Environmental consultant
+20,Angela Boone,MD,Acupuncturist
+21,Linda Olson,NP,"Pharmacist, community"
+22,William Ross,MD,Acupuncturist
+23,Mike Berry,NP,Colour technologist
+24,Elizabeth Miller,DO,Acupuncturist
+25,Mike Berry,NP,Quantity surveyor
+26,Robert Schultz,MD,Acupuncturist
+27,Robert Schultz,NP,Acupuncturist
+28,Elizabeth Miller,DO,Risk analyst
+29,Michelle Bright,DO,"Pharmacist, community"
+30,Robert Schultz,DO,Risk analyst
+31,Angela Boone,PA,Quantity surveyor
+32,Michelle Bright,PA,Acupuncturist
+33,Elizabeth Miller,MD,Acupuncturist
+34,Angela Boone,MD,Risk analyst
+35,Linda Olson,PA,Environmental consultant
+36,Linda Olson,DO,Colour technologist
+37,Linda Olson,NP,Risk analyst
+38,Angela Boone,DO,Colour technologist
+39,Michelle Bright,MD,Risk analyst
+40,Paul Huang,NP,Quantity surveyor
+41,Robert Schultz,PA,Risk analyst
+42,Elizabeth Miller,MD,Quantity surveyor
+43,Linda Olson,PA,Colour technologist
+44,William Ross,PA,"Pharmacist, community"
+45,Michelle Bright,MD,Colour technologist
+46,Paul Huang,MD,Risk analyst
+47,Michelle Bright,NP,"Pharmacist, community"
+48,Robert Schultz,NP,Environmental consultant
+49,Robert Schultz,PA,Acupuncturist
+50,Mike Berry,PA,Risk analyst
+51,Angela Boone,DO,Acupuncturist
+52,Robert Schultz,PA,"Pharmacist, community"
+53,Robert Schultz,MD,Environmental consultant
+54,Paul Huang,PA,Quantity surveyor
+55,Linda Olson,MD,Risk analyst
+56,Linda Olson,NP,Colour technologist
+57,William Ross,DO,Colour technologist
+58,Robert Schultz,DO,Quantity surveyor
+59,Mike Berry,DO,Risk analyst
+60,Linda Olson,DO,Quantity surveyor
+61,Linda Olson,MD,Acupuncturist
+62,Elizabeth Miller,PA,"Pharmacist, community"
+63,Robert Schultz,NP,Risk analyst
+64,William Ross,MD,"Pharmacist, community"
+65,Angela Boone,PA,Environmental consultant
+66,Elizabeth Miller,MD,"Pharmacist, community"
+67,Elizabeth Miller,MD,Environmental consultant
+68,Mike Berry,MD,"Pharmacist, community"
+69,Robert Schultz,NP,Colour technologist
+70,Linda Olson,PA,Risk analyst
+71,Paul Huang,NP,Risk analyst
+72,Michelle Bright,NP,Risk analyst
+73,Angela Boone,NP,Risk analyst
+74,Mike Berry,MD,Environmental consultant
+75,Linda Olson,PA,"Pharmacist, community"
+76,Mike Berry,PA,Quantity surveyor
+77,Mike Berry,MD,Quantity surveyor
+78,William Ross,DO,Environmental consultant
+79,Elizabeth Miller,NP,Quantity surveyor
+80,Paul Huang,MD,Acupuncturist
+81,Paul Huang,DO,Risk analyst
+82,Michelle Bright,PA,Quantity surveyor
+83,Robert Schultz,DO,"Pharmacist, community"
+84,Paul Huang,DO,Colour technologist
+85,Paul Huang,DO,"Pharmacist, community"
+86,Elizabeth Miller,PA,Colour technologist
+87,Robert Schultz,PA,Colour technologist
+88,Angela Boone,MD,Quantity surveyor
+89,Michelle Bright,DO,Acupuncturist
+90,Michelle Bright,DO,Quantity surveyor
+91,Robert Schultz,PA,Quantity surveyor
+92,Paul Huang,PA,Acupuncturist
+93,Linda Olson,MD,Quantity surveyor
+94,Mike Berry,DO,Colour technologist
+95,Linda Olson,PA,Acupuncturist
+96,Mike Berry,MD,Acupuncturist
+97,Linda Olson,MD,Environmental consultant
+98,William Ross,NP,Environmental consultant
+99,Elizabeth Miller,NP,Acupuncturist
+100,Mike Berry,NP,Environmental consultant
+101,Angela Boone,PA,Colour technologist
+102,William Ross,PA,Risk analyst
+103,Angela Boone,DO,"Pharmacist, community"
+104,Robert Schultz,MD,"Pharmacist, community"
+105,Robert Schultz,MD,Colour technologist
+106,Elizabeth Miller,DO,Quantity surveyor
+107,Elizabeth Miller,NP,Colour technologist
+108,Paul Huang,PA,Risk analyst
+109,Angela Boone,MD,"Pharmacist, community"
+110,Robert Schultz,DO,Colour technologist
+111,Linda Olson,NP,Quantity surveyor
+112,Paul Huang,PA,Environmental consultant
+113,Elizabeth Miller,DO,Colour technologist
+114,William Ross,DO,Risk analyst
+115,Michelle Bright,PA,Risk analyst
+116,Elizabeth Miller,PA,Quantity surveyor
+117,Elizabeth Miller,MD,Risk analyst
+118,Michelle Bright,NP,Acupuncturist
+119,Paul Huang,NP,Environmental consultant
+120,William Ross,MD,Risk analyst
+121,William Ross,PA,Environmental consultant
+122,Angela Boone,NP,Acupuncturist
+123,Michelle Bright,NP,Quantity surveyor
+124,William Ross,NP,"Pharmacist, community"
+125,Michelle Bright,PA,Environmental consultant
+126,Mike Berry,NP,Acupuncturist
+127,Elizabeth Miller,NP,Risk analyst
+128,William Ross,MD,Environmental consultant
+129,William Ross,NP,Risk analyst
+130,Angela Boone,MD,Colour technologist
+131,Elizabeth Miller,MD,Colour technologist
+132,Angela Boone,PA,"Pharmacist, community"
+133,Mike Berry,NP,"Pharmacist, community"
+134,Robert Schultz,PA,Environmental consultant
+135,Angela Boone,PA,Risk analyst
+136,Michelle Bright,DO,Environmental consultant
+137,Linda Olson,MD,Colour technologist
+138,Linda Olson,NP,Environmental consultant
+139,Mike Berry,PA,Colour technologist
+140,Paul Huang,PA,Colour technologist
+141,Paul Huang,DO,Environmental consultant
+142,Paul Huang,MD,Quantity surveyor
+143,Robert Schultz,MD,Quantity surveyor
+144,Michelle Bright,PA,"Pharmacist, community"
+145,Paul Huang,NP,Acupuncturist
+146,Mike Berry,PA,"Pharmacist, community"
+147,Angela Boone,NP,"Pharmacist, community"
+148,Linda Olson,DO,"Pharmacist, community"
+149,Elizabeth Miller,PA,Environmental consultant
+150,Paul Huang,MD,Environmental consultant
+151,William Ross,NP,Quantity surveyor
+152,Angela Boone,PA,Acupuncturist
+153,William Ross,PA,Quantity surveyor
+154,Mike Berry,PA,Environmental consultant
+155,William Ross,NP,Colour technologist
+156,William Ross,DO,"Pharmacist, community"
+157,Paul Huang,PA,"Pharmacist, community"
+158,Linda Olson,DO,Acupuncturist
+159,Robert Schultz,NP,Quantity surveyor
+160,Paul Huang,NP,"Pharmacist, community"
+161,William Ross,NP,Acupuncturist
+162,Mike Berry,DO,Acupuncturist
+163,Mike Berry,PA,Acupuncturist
+164,Mike Berry,MD,Colour technologist
+165,Michelle Bright,MD,Environmental consultant
+166,Angela Boone,DO,Risk analyst
+167,Linda Olson,DO,Risk analyst
+168,Elizabeth Miller,DO,Environmental consultant
+169,Angela Boone,DO,Environmental consultant
+170,Angela Boone,MD,Environmental consultant
+171,Mike Berry,DO,"Pharmacist, community"
+172,Robert Schultz,DO,Environmental consultant
+173,William Ross,PA,Acupuncturist
+174,Michelle Bright,MD,Acupuncturist
+175,Linda Olson,DO,Environmental consultant
+176,Robert Schultz,NP,"Pharmacist, community"
+177,Robert Schultz,MD,Risk analyst
+178,Mike Berry,NP,Risk analyst
+179,Linda Olson,NP,Acupuncturist
+180,Paul Huang,DO,Acupuncturist
+181,William Ross,DO,Quantity surveyor
+182,Michelle Bright,MD,Quantity surveyor
+183,Mike Berry,DO,Environmental consultant
+184,Paul Huang,DO,Quantity surveyor
